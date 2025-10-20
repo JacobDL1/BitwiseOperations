@@ -1,3 +1,5 @@
+#include "major1.h"
+
 int endian(int x)
 {
     int B0 = (x >> 24) & 0xFF; //first byte
