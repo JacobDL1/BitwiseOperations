@@ -5,10 +5,10 @@
 #include <stdlib.h> //exit()
 #include <stdint.h> //uint32_t
 
-int endian(int x);
-int clz(int x);
-int parity(int x);
-int rotate(int x, int y);
+unsigned int endian(unsigned int x);
+unsigned int clz(unsigned int x);
+unsigned int parity(unsigned int x);
+unsigned int rotate(unsigned int x, unsigned int y);
 void menu();
 
 #endif
