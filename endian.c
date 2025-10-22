@@ -1,3 +1,5 @@
+//Jacob Lamb, jdl0385
+
 #include "major1.h"
 
 int endian(int x)
