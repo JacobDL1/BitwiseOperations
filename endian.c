@@ -1,5 +1,8 @@
-//Jacob Lamb, jdl0385
-
+/*Jacob Lamb, jdl0385
+CSCE 3600 Section 2
+10/25/2025
+Description: Breaks input into four bytes, and rearranges those bytes from the order of 0, 1, 2, 3 to  3, 2, 1, 0
+*/
 #include "major1.h"
 
 unsigned int endian(unsigned int x)
