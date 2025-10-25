@@ -2,7 +2,7 @@
 
 #include "major1.h"
 
-int endian(int x)
+unsigned int endian(int x)
 {
     int B0 = (x >> 24) & 0xFF; //first byte
     int B1 = (x >> 16) & 0xFF; //second byte
