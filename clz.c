@@ -1,8 +1,7 @@
 // Jaskarn Singh, js2411
 #include "major1.h"
-#include <stdint.h>
 
-int clz(uint32_t x) {
+unsigned int clz(unsigned int x) {
     if (x == 0u) return 32;
 
     int n = 0;
