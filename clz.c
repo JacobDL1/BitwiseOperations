@@ -1,4 +1,6 @@
 // Jaskarn Singh, js2411
+// Class:3600.002, Team:15 Date:10/25/2025
+// Description: Counts the leading zero bits of a 32-bit unsigned value.
 #include "major1.h"
 
 unsigned int clz(unsigned int x) {
