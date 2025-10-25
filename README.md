@@ -22,3 +22,6 @@ for which function to use, reading in an integer (will read in two integers if r
 by the user.
 
 Date of Setup: 9/28/2025
+
+Known Bugs or Problems:
+There are no known bugs or problems, all issues found have been addressed and fixed.
