@@ -7,7 +7,7 @@ CC = gcc
 CFLAGS = -Wall -std=c99
 
 # Target executable name
-TARGET = major1
+TARGET = bitwisemenu
 
 # Object files
 OBJS = major1.o clz.o endian.o rotate.o parity.o
