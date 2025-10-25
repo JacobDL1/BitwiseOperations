@@ -8,7 +8,7 @@
 unsigned int endian(unsigned int x);
 unsigned int clz(unsigned int x);
 unsigned int parity(unsigned int x);
-unsigned int rotate(unsigned int x, unsigned int y);
+unsigned int rotate(unsigned int num, unsigned int shift);
 void menu();
 
 #endif
