@@ -43,6 +43,7 @@ void menu()
 int main(void)
 {
     int choice;              /* User's menu selection */
+    int x_signed;            /* Used for input validation for 32-bit input */
     unsigned int x;          /* First operand for operations */
     unsigned int y;          /* Second operand for rotate operation */
     unsigned int result;     /* Result of the operation */
@@ -71,9 +72,11 @@ int main(void)
         /* Continue prompting until valid input received (>= 1) */
         do {
             printf("Enter a 32-bit number (>= 1 and <= 4294967295, inclusively): ");
-            scanf("%u", &x);
-        } while (x < 1);  /* Repeat if operand is 0 or invalid */
+            scanf("%d", &x_signed);
+        } while (x_signed < 1);  /* Repeat if operand is 0 or invalid */
         
+        x = (unsigned int)x_signed; /* typecasts x_signed to unsigned int and assigns to x */
+
         /* Special case: If Rotate Right is selected, get second operand */
         if (choice == 3) {
             /* Continue prompting until valid rotate amount received (0-31) */
