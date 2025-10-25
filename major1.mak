@@ -1,6 +1,6 @@
 # Makefile for Major Assignment 1 - Bitwise Operations
-# Group: [Your Group Name]
-# Date: [Current Date]
+# Group: Group 15
+# Date: 10/25/2025
 
 # Compiler and flags
 CC = gcc
